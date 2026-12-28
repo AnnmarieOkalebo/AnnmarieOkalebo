@@ -1,0 +1,241 @@
+Employee_ID,Department,Hire_Date,Last_Working_Date,Voluntary_Exit
+EMP-0001,Customer Support,2026-04-25,,
+EMP-0002,Technology,2023-11-27,,
+EMP-0003,Technology,2022-01-31,,
+EMP-0004,People & HR,2026-08-31,,
+EMP-0005,People & HR,2024-06-23,2026-02-03,Yes
+EMP-0006,Finance,2025-07-29,2026-06-04,Yes
+EMP-0007,People & HR,2022-03-08,,
+EMP-0008,Operations,2023-10-01,,
+EMP-0009,Operations,2024-12-25,2026-10-04,Yes
+EMP-0010,People & HR,2025-01-02,,
+EMP-0011,Operations,2024-09-01,,
+EMP-0012,Operations,2023-04-09,,
+EMP-0013,Technology,2024-10-03,2025-08-11,No
+EMP-0014,Customer Support,2024-01-14,,
+EMP-0015,Customer Support,2022-07-15,2025-02-24,Yes
+EMP-0016,Operations,2024-07-20,,
+EMP-0017,Customer Support,2022-11-22,,
+EMP-0018,Customer Support,2024-02-20,2024-09-04,Yes
+EMP-0019,Sales,2023-04-14,,
+EMP-0020,Technology,2026-06-16,,
+EMP-0021,People & HR,2024-04-10,2026-11-12,Yes
+EMP-0022,Operations,2022-09-18,,
+EMP-0023,Sales,2022-08-20,,
+EMP-0024,Operations,2022-09-09,2026-02-02,Yes
+EMP-0025,People & HR,2021-08-14,,
+EMP-0026,Customer Support,2021-09-08,,
+EMP-0027,Customer Support,2024-02-27,,
+EMP-0028,Technology,2026-02-23,2026-10-16,Yes
+EMP-0029,Technology,2024-02-24,,
+EMP-0030,Operations,2021-03-24,2026-04-30,No
+EMP-0031,Customer Support,2026-06-06,2026-08-16,No
+EMP-0032,Sales,2021-12-02,,
+EMP-0033,People & HR,2026-06-07,,
+EMP-0034,Sales,2025-04-28,,
+EMP-0035,Customer Support,2025-09-22,,
+EMP-0036,Technology,2026-10-09,,
+EMP-0037,Sales,2024-08-10,2026-01-04,Yes
+EMP-0038,Sales,2023-03-29,,
+EMP-0039,Technology,2025-03-15,,
+EMP-0040,Operations,2023-10-08,,
+EMP-0041,Finance,2021-03-17,2026-05-05,Yes
+EMP-0042,Operations,2024-04-09,,
+EMP-0043,Operations,2026-08-04,2026-11-19,Unknown
+EMP-0044,Finance,2026-04-13,,
+EMP-0045,Customer Support,2023-01-14,2026-03-08,Yes
+EMP-0046,Operations,2025-06-28,2026-07-28,Yes
+EMP-0047,Operations,2025-09-05,,
+EMP-0048,Operations,2026-08-23,,
+EMP-0049,People & HR,2023-03-02,,
+EMP-0050,Customer Support,2024-01-24,2026-01-25,Unknown
+EMP-0051,Customer Support,2026-08-08,2026-09-25,Yes
+EMP-0052,Customer Support,2021-04-16,,
+EMP-0053,Operations,2023-02-22,,
+EMP-0054,Customer Support,2024-02-16,2024-07-04,Yes
+EMP-0055,Customer Support,2021-06-08,2025-03-23,Yes
+EMP-0056,Customer Support,2022-11-26,2026-05-30,Yes
+EMP-0057,Finance,2022-01-11,,
+EMP-0058,Technology,2024-10-30,,
+EMP-0059,Technology,2024-07-09,,
+EMP-0060,Sales,2022-10-15,,
+EMP-0061,People & HR,2024-11-30,,
+EMP-0062,Operations,2024-11-13,,
+EMP-0063,People & HR,2021-06-18,2026-03-08,Yes
+EMP-0064,People & HR,2024-05-19,,
+EMP-0065,Sales,2023-01-24,,
+EMP-0066,People & HR,2021-02-15,,
+EMP-0067,Sales,2026-04-08,2026-09-24,Yes
+EMP-0068,Operations,2024-02-28,2026-05-22,Yes
+EMP-0069,Sales,2025-08-13,,
+EMP-0070,Operations,2025-04-06,,
+EMP-0071,Finance,2021-10-18,,
+EMP-0072,Technology,2024-10-18,,
+EMP-0073,Sales,2025-02-21,,
+EMP-0074,Technology,2026-10-01,,
+EMP-0075,Customer Support,2026-01-31,,
+EMP-0076,People & HR,2021-01-28,,
+EMP-0077,Technology,2024-09-10,,
+EMP-0078,Operations,2025-01-06,2025-03-07,Yes
+EMP-0079,Sales,2024-06-30,,
+EMP-0080,Operations,2026-06-12,,
+EMP-0081,Operations,2026-02-09,,
+EMP-0082,Customer Support,2024-03-10,2025-01-31,No
+EMP-0083,Technology,2024-01-09,,
+EMP-0084,Operations,2021-07-27,,
+EMP-0085,Customer Support,2023-01-30,,
+EMP-0086,Customer Support,2026-01-09,,
+EMP-0087,Sales,2021-10-26,2024-01-20,Yes
+EMP-0088,Customer Support,2025-08-17,,
+EMP-0089,Sales,2021-02-18,,
+EMP-0090,Operations,2024-08-09,2025-10-28,Yes
+EMP-0091,Customer Support,2023-01-01,,
+EMP-0092,Customer Support,2024-05-28,,
+EMP-0093,Finance,2022-01-12,,
+EMP-0094,Customer Support,2021-12-10,,
+EMP-0095,Finance,2026-02-01,,
+EMP-0096,Technology,2026-07-28,,
+EMP-0097,Operations,2022-06-03,2024-10-01,No
+EMP-0098,Operations,2023-07-01,2025-04-15,No
+EMP-0099,Operations,2024-05-29,2026-03-31,Yes
+EMP-0100,Operations,2023-05-28,2024-09-17,Yes
+EMP-0101,Operations,2023-03-24,,
+EMP-0102,Sales,2024-02-25,,
+EMP-0103,Operations,2025-05-28,,
+EMP-0104,Finance,2021-06-16,,
+EMP-0105,Customer Support,2026-04-16,,
+EMP-0106,Sales,2025-01-26,,
+EMP-0107,Sales,2023-05-31,,
+EMP-0108,Customer Support,2024-10-07,,
+EMP-0109,Sales,2023-12-20,,
+EMP-0110,Sales,2026-11-20,,
+EMP-0111,People & HR,2025-03-26,,
+EMP-0112,Finance,2021-05-27,,
+EMP-0113,Operations,2023-10-01,,
+EMP-0114,Customer Support,2023-12-06,,
+EMP-0115,Customer Support,2024-10-29,,
+EMP-0116,Technology,2024-09-27,,
+EMP-0117,Operations,2021-02-05,2024-04-09,Yes
+EMP-0118,Operations,2025-07-03,2026-04-19,No
+EMP-0119,Finance,2024-01-04,,
+EMP-0120,People & HR,2023-06-27,,
+EMP-0121,Sales,2025-11-18,2026-11-21,No
+EMP-0122,Operations,2025-02-09,,
+EMP-0123,Sales,2025-10-18,,
+EMP-0124,Customer Support,2023-08-27,,
+EMP-0125,Operations,2026-05-10,,
+EMP-0126,Sales,2026-10-02,,
+EMP-0127,Customer Support,2023-04-12,2025-12-29,No
+EMP-0128,Technology,2022-10-28,2025-01-14,Yes
+EMP-0129,Sales,2023-01-19,,
+EMP-0130,Finance,2022-01-06,,
+EMP-0131,Operations,2021-11-27,2025-05-31,Yes
+EMP-0132,Sales,2025-06-06,,
+EMP-0133,Technology,2025-10-12,,
+EMP-0134,Finance,2024-07-17,,
+EMP-0135,Operations,2025-10-06,,
+EMP-0136,Sales,2023-08-26,,
+EMP-0137,Customer Support,2022-04-03,2024-07-01,Unknown
+EMP-0138,Customer Support,2024-10-23,2026-02-07,Yes
+EMP-0139,Finance,2021-07-12,,
+EMP-0140,Technology,2025-01-04,,
+EMP-0141,Operations,2022-09-05,,
+EMP-0142,Technology,2025-04-08,,
+EMP-0143,Operations,2021-01-17,,
+EMP-0144,Sales,2021-03-16,2026-08-03,No
+EMP-0145,Operations,2023-05-16,,
+EMP-0146,Customer Support,2024-02-08,,
+EMP-0147,Technology,2022-05-19,,
+EMP-0148,Customer Support,2024-05-15,2026-03-07,Yes
+EMP-0149,Operations,2023-07-26,,
+EMP-0150,Technology,2022-08-08,,
+EMP-0151,Customer Support,2026-08-30,,
+EMP-0152,Technology,2025-09-12,,
+EMP-0153,Customer Support,2024-08-01,2025-05-20,Yes
+EMP-0154,Operations,2023-05-11,,
+EMP-0155,Finance,2026-01-27,,
+EMP-0156,Customer Support,2023-12-10,2026-10-04,No
+EMP-0157,Operations,2024-04-13,,
+EMP-0158,Customer Support,2024-04-22,2026-09-17,Yes
+EMP-0159,Customer Support,2024-02-12,,
+EMP-0160,Customer Support,2026-06-14,,
+EMP-0161,People & HR,2025-01-12,,
+EMP-0162,Technology,2023-01-30,,
+EMP-0163,People & HR,2024-05-23,2025-09-06,Yes
+EMP-0164,Technology,2024-06-27,,
+EMP-0165,Sales,2023-11-22,,
+EMP-0166,Operations,2026-01-19,,
+EMP-0167,Sales,2023-10-30,,
+EMP-0168,Sales,2023-11-08,2025-08-14,No
+EMP-0169,Finance,2024-03-19,2024-11-30,Yes
+EMP-0170,People & HR,2024-01-21,2025-09-18,Yes
+EMP-0171,Operations,2025-04-13,2026-03-10,No
+EMP-0172,Operations,2023-05-01,,
+EMP-0173,Customer Support,2024-05-17,2025-06-16,Yes
+EMP-0174,Operations,2024-03-28,2026-08-16,Yes
+EMP-0175,Operations,2025-02-15,,
+EMP-0176,Finance,2024-02-21,,
+EMP-0177,Operations,2025-09-09,,
+EMP-0178,Technology,2025-05-29,,
+EMP-0179,Finance,2025-12-20,2026-11-02,Yes
+EMP-0180,Operations,2022-08-11,,
+EMP-0181,Finance,2025-12-21,2026-08-11,Yes
+EMP-0182,Sales,2024-05-27,,
+EMP-0183,Operations,2023-03-13,2024-07-14,Yes
+EMP-0184,Customer Support,2025-12-09,,
+EMP-0185,People & HR,2025-08-31,,
+EMP-0186,Operations,2024-05-03,,
+EMP-0187,Customer Support,2024-10-24,,
+EMP-0188,Finance,2024-02-08,,
+EMP-0189,Operations,2025-01-12,,
+EMP-0190,Sales,2024-12-02,2026-03-07,Yes
+EMP-0191,Customer Support,2024-09-29,2026-04-08,Yes
+EMP-0192,Technology,2026-10-18,,
+EMP-0193,Sales,2022-08-27,2026-08-08,No
+EMP-0194,Sales,2026-08-13,,
+EMP-0195,Technology,2023-03-29,,
+EMP-0196,Customer Support,2024-03-14,2024-06-29,No
+EMP-0197,Sales,2023-04-06,,
+EMP-0198,Operations,2023-07-18,,
+EMP-0199,Operations,2023-08-09,,
+EMP-0200,Sales,2021-06-19,,
+EMP-0201,Customer Support,2024-05-23,,
+EMP-0202,Operations,2025-02-04,2025-10-19,Yes
+EMP-0203,Customer Support,2023-03-14,,
+EMP-0204,Sales,2026-05-03,2026-09-11,Yes
+EMP-0205,Operations,2026-01-17,2026-11-08,No
+EMP-0206,Operations,2022-11-13,2026-10-24,Yes
+EMP-0207,Operations,2022-11-06,,
+EMP-0208,Technology,2021-04-30,,
+EMP-0209,Operations,2021-02-25,2024-04-27,Unknown
+EMP-0210,Operations,2024-12-09,,
+EMP-0211,Customer Support,2023-04-20,,
+EMP-0212,Finance,2021-08-27,,
+EMP-0213,Sales,2023-09-14,,
+EMP-0214,Customer Support,2023-10-15,,
+EMP-0215,Operations,2023-03-02,,
+EMP-0216,Sales,2026-06-30,2026-11-05,Yes
+EMP-0217,Sales,2021-03-12,,
+EMP-0218,Operations,2025-12-29,,
+EMP-0219,Operations,2022-01-29,,
+EMP-0220,Customer Support,2022-06-12,2024-03-14,Yes
+EMP-0221,Operations,2025-03-20,2025-05-27,Yes
+EMP-0222,Operations,2024-11-16,,
+EMP-0223,Operations,2025-07-31,,
+EMP-0224,Customer Support,2023-01-21,2025-05-09,Yes
+EMP-0225,Technology,2024-10-25,,
+EMP-0226,Operations,2024-08-17,,
+EMP-0227,Operations,2025-07-02,,
+EMP-0228,Sales,2025-11-06,,
+EMP-0229,Customer Support,2023-01-27,2024-09-01,Yes
+EMP-0230,Operations,2024-02-16,,
+EMP-0231,Technology,2026-09-07,,
+EMP-0232,Customer Support,2024-04-20,2026-11-14,Yes
+EMP-0233,Sales,2025-02-14,,
+EMP-0234,Sales,2021-05-28,,
+EMP-0235,Sales,2026-08-12,,
+EMP-0236,Customer Support,2023-10-30,,
+EMP-0237,Operations,2024-05-10,,
+EMP-0238,People & HR,2025-01-25,,
+EMP-0239,Customer Support,2026-02-23,,
+EMP-0240,Customer Support,2022-08-11,2024-10-12,Unknown
