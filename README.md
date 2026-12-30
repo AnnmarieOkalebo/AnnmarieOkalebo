@@ -8,6 +8,12 @@ I hold an MSc in Business and Economics with experience in accounting, financial
 
 ## Selected investigations
 
+### The Capability Translation Gap
+
+I would have declined the USD 44 million MyTravel option. At an illustrative saving of USD 50 per trip, renewal costs USD 19 million more than continuing with the existing system at 500,000 trips. At one million trips, declining costs USD 6 million in forgone savings.
+
+[Reconcile eight fictional travel claims and test the renewal decision](https://annmarie-okalebo.pages.dev/The%20Capability%20Translation%20Gap)
+
 ### Should First Citizens spend the full USD 1.2 billion?
 
 I recommended deferring the first USD 300 million repurchase. Waiting costs USD 5.80 per continuing share in recovery and protects USD 13.29 under stress. At an assumed 40% probability of stress, deferral adds USD 1.84 per share in expected value.
