@@ -20,6 +20,12 @@ I recommended retaining the Defense Travel System and excluding its historical s
 
 [Compare the GAO figures and test the savings forecast](https://annmarie-okalebo.pages.dev/The%20Cost%20of%20Apparent%20Success)
 
+### Can the Savings Fund the Switch?
+
+I recommended declining the USD 44 million MyTravel option and retaining DTS for continuity. At one million trips, the illustrative case shows a USD 6 million economic surplus alongside a USD 4 million funding gap. The two amounts cannot be added together.
+
+[Compare the cash and economic thresholds](https://annmarie-okalebo.pages.dev/Can%20the%20Savings%20Fund%20the%20Switch)
+
 ### Should First Citizens spend the full USD 1.2 billion?
 
 I recommended deferring the first USD 300 million repurchase. Waiting costs USD 5.80 per continuing share in recovery and protects USD 13.29 under stress. At an assumed 40% probability of stress, deferral adds USD 1.84 per share in expected value.
