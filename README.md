@@ -4,35 +4,31 @@
 
 [Analytical portfolio](https://annmarie-okalebo.pages.dev/) · [Interactive AI reliability simulator](https://annmarie-okalebo.pages.dev/evaluation.html) · [SQL and verification](https://github.com/AnnmarieOkalebo/AnnmarieOkalebo/blob/main/Methods.md)
 
-I investigate what a headline figure leaves out. When a company hires 35 people and ends the period with four fewer employees, my first question is how much of its recruitment budget went towards replacing people who left.
-
-My work spans financial modelling, procurement, recruitment support and three years in accounting. I hold an MSc in Business and Economics from Halmstad University, where I studied on a Swedish Institute Scholarship.
+I hold an MSc in Business and Economics with experience in accounting, financial analysis and business operations. I use financial models and operational evidence to explain performance gaps, quantify the consequences of alternative decisions and form clear recommendations. Independent research covers corporate financial performance, workforce investment and AI evaluation reliability.
 
 ## Selected investigations
 
-### What did 35 hires buy the organisation?
+### When does higher sales volume reduce contribution?
 
-In a synthetic workforce of 173 people, **35 hires and 39 departures** left 169 employees. Customer Support had the highest turnover rate, while Operations lost the most people. I would investigate why people left Customer Support and which positions still need cover in Operations.
+In a simulation using 256 Northwind orders, five additional discount points and 15% more volume raised sales by USD 37,476 but reduced contribution by USD 6,239. With variable product costs at 60% of gross sales and proportional freight, I recommended keeping current prices unless volume could grow by at least 20.76%.
 
-To calculate replacement spending, I would first match each hire to an approved vacancy. Headcount alone cannot tell us which jobs were newly created.
+### Should Customer Support fund a retention pilot?
+
+In 240 synthetic records, Customer Support had 11 exits against an average staff of 32. I recommended a capped SEK 186,000 pilot only if three prevented resignations would each avoid SEK 80,000 in replacement costs. At a 10% risk of no effect, expected savings were SEK 30,000. Above 22.5%, expected costs exceeded savings.
 
 [Read the workforce analysis](https://annmarie-okalebo.pages.dev/#workforce) · [Inspect the SQL](https://github.com/AnnmarieOkalebo/AnnmarieOkalebo/blob/main/turnover.sql) · [Reproduce the results](https://github.com/AnnmarieOkalebo/AnnmarieOkalebo/blob/main/Methods.md)
 
 ### When does a high score conceal a failed task?
 
-In the published Scale AI Cooperation Bench results, **151 of 547 runs scoring at least 90% failed**. Raising the threshold to 95% still admitted 37 failures among 433 qualifying runs. I would check mandatory steps and penalties before ranking results by score.
+In the Scale AI benchmark, **37 of 433 runs scoring at least 95% failed**. I recommended checking task completion and penalties before ranking eligible runs by score.
 
 [Change the threshold](https://annmarie-okalebo.pages.dev/evaluation.html) · [Examine the rent assistance case](https://annmarie-okalebo.pages.dev/#scale)
 
 ### Where did Tesla’s revenue growth go?
 
-For the first nine months of 2026, Tesla reported **12.5% more revenue and 30.2% less operating income** than a year earlier. Operating expenses rose by USD 3,769 million, absorbing the entire USD 2,880 million increase in gross profit. That left an operating income shortfall of USD 889 million.
+For the first nine months of 2026, operating expenses rose USD 3,769 million against a USD 2,880 million gain in gross profit. Operating income fell USD 889 million. I recommended testing expansion proposals against expected cash flows before committing capital.
 
-[Follow the figures from revenue to free cash flow](https://annmarie-okalebo.pages.dev/#tesla)
+[Financial analysis](https://annmarie-okalebo.pages.dev/#tesla) · [Trade execution research](https://annmarie-okalebo.pages.dev/#jane)
 
-## Further research
+*Independent research with AI assistance. Financial scenarios are estimates. Northwind is fictional and the workforce records are synthetic.*
 
-- **[Project Chariot](https://annmarie-okalebo.pages.dev/#chariot)** · Why I recommended keeping a human decision-maker in control after evaluating 16 system outputs against 112 criteria.
-- **[Trade execution](https://annmarie-okalebo.pages.dev/#jane)** · What distinguished the two exceptions in 48 matched comparisons of market and marketable limit orders.
-
-*Independent research with AI assistance. The workforce data are synthetic.*
