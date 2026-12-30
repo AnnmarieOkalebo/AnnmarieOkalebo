@@ -30,5 +30,4 @@ For the first nine months of 2026, operating expenses rose USD 3,769 million aga
 
 [Financial analysis](https://annmarie-okalebo.pages.dev/#tesla) · [Trade execution research](https://annmarie-okalebo.pages.dev/#jane)
 
-*Independent research with AI assistance. Financial scenarios are estimates. Northwind is fictional and the workforce records are synthetic.*
-
+*Financial scenarios are estimates. Northwind is fictional and the workforce records are synthetic.*

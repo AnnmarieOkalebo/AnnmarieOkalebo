@@ -21,5 +21,3 @@ Turnover is departures divided by the mean of opening and closing headcount. A z
 In 2026, 173 opening employees plus 35 hires less 39 departures left 169. Customer Support lost 11 people against an average staff of 32 (34.4%). Operations lost 12 against 49.5 (24.2%). The largest proportional loss and the largest absolute loss call for different responses.
 
 I would ask Customer Support which departures were avoidable and Operations which positions still need cover. Counts alone cannot identify replacement hires or explain why employees left. Matching approved vacancies to hires and exit records would support a cost comparison between recruitment and retention.
-
-The SQL and Python reproduction was prepared with AI assistance for this portfolio.
