@@ -10,7 +10,7 @@ I hold an MSc in Business and Economics with experience in accounting, financial
 
 ### The Capability Translation Gap
 
-I would have declined the USD 44 million MyTravel option. At an illustrative saving of USD 50 per trip, renewal costs USD 19 million more than continuing with the existing system at 500,000 trips. At one million trips, declining costs USD 6 million in forgone savings.
+In my retrospective assessment, I recommended declining the USD 44 million MyTravel contract option. At an illustrative saving of USD 50 per trip, renewal costs USD 19 million more than continuing with the existing system at 500,000 trips. At one million trips, declining costs USD 6 million in forgone savings.
 
 [Reconcile eight fictional travel claims and test the renewal decision](https://annmarie-okalebo.pages.dev/The%20Capability%20Translation%20Gap)
 
