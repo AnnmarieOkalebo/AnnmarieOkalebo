@@ -8,6 +8,12 @@ I hold an MSc in Business and Economics with experience in accounting, financial
 
 ## Selected investigations
 
+### Should First Citizens spend the full USD 1.2 billion?
+
+I recommended deferring the first USD 300 million repurchase. Waiting costs USD 5.80 per continuing share in recovery and protects USD 13.29 under stress. At an assumed 40% probability of stress, deferral adds USD 1.84 per share in expected value.
+
+[Test the capital decision](https://annmarie-okalebo.pages.dev/Bank%20Capital%20Review) · [Download the evidence and verification scripts](https://annmarie-okalebo.pages.dev/Bank%20Capital%20Evidence.zip)
+
 ### When does higher sales volume reduce contribution?
 
 In a simulation using 256 Northwind orders, five additional discount points and 15% more volume raised sales by USD 37,476 but reduced contribution by USD 6,239. With variable product costs at 60% of gross sales and proportional freight, I recommended keeping current prices unless volume could grow by at least 20.76%.
