@@ -14,6 +14,12 @@ I concluded that the Department of Defense was right to decline the USD 44 milli
 
 [Reconcile eight fictional travel claims and test the renewal decision](https://annmarie-okalebo.pages.dev/The%20Capability%20Translation%20Gap)
 
+### The Cost of Apparent Success
+
+I recommended retaining the Defense Travel System and excluding its historical savings forecast from the current budget. If two disputed benefits failed and every other forecast line held, committing the full USD 56.4 million elsewhere would leave USD 55.2 million unfunded annually in fiscal year 2003 dollars.
+
+[Compare the GAO figures and test the savings forecast](https://annmarie-okalebo.pages.dev/The%20Cost%20of%20Apparent%20Success)
+
 ### Should First Citizens spend the full USD 1.2 billion?
 
 I recommended deferring the first USD 300 million repurchase. Waiting costs USD 5.80 per continuing share in recovery and protects USD 13.29 under stress. At an assumed 40% probability of stress, deferral adds USD 1.84 per share in expected value.
